@@ -1,16 +1,13 @@
 {
   "name": "todo-reactjs",
   "private": true,
-  "homepage": "https://Melanie-MB15.github.io/todolist-react",
   "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "preview": "vite preview",
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d build"
+    "preview": "vite preview"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.5",
